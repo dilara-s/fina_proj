@@ -1,0 +1,775 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A30F8A3F2F114B9600C6F1DD /* FirebaseAnalytics in Frameworks */ = {isa = PBXBuildFile; productRef = A30F8A3E2F114B9600C6F1DD /* FirebaseAnalytics */; };
+		A30F8A412F114B9600C6F1DD /* FirebaseCrashlytics in Frameworks */ = {isa = PBXBuildFile; productRef = A30F8A402F114B9600C6F1DD /* FirebaseCrashlytics */; };
+		A30F8A432F114B9600C6F1DD /* FirebaseRemoteConfig in Frameworks */ = {isa = PBXBuildFile; productRef = A30F8A422F114B9600C6F1DD /* FirebaseRemoteConfig */; };
+		A30F8A462F116F5700C6F1DD /* HabitAPI in Frameworks */ = {isa = PBXBuildFile; productRef = A30F8A452F116F5700C6F1DD /* HabitAPI */; };
+		A30F8A482F116F5700C6F1DD /* HabitImpl in Frameworks */ = {isa = PBXBuildFile; productRef = A30F8A472F116F5700C6F1DD /* HabitImpl */; };
+		A316F8B42F1498B30026D246 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = A316F8B32F1498B30026D246 /* GoogleService-Info.plist */; };
+		A316F8B52F1498B30026D246 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = A316F8B32F1498B30026D246 /* GoogleService-Info.plist */; };
+		A316F8B62F1498B30026D246 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = A316F8B32F1498B30026D246 /* GoogleService-Info.plist */; };
+		A316F8BD2F1503460026D246 /* FirebaseRemoteConfig in Frameworks */ = {isa = PBXBuildFile; productRef = A316F8BC2F1503460026D246 /* FirebaseRemoteConfig */; };
+		A316F8BF2F15034A0026D246 /* HabitAPI in Frameworks */ = {isa = PBXBuildFile; productRef = A316F8BE2F15034A0026D246 /* HabitAPI */; };
+		A316F8C12F15034A0026D246 /* HabitImpl in Frameworks */ = {isa = PBXBuildFile; productRef = A316F8C02F15034A0026D246 /* HabitImpl */; };
+		A316F8C32F1503550026D246 /* FirebaseAnalytics in Frameworks */ = {isa = PBXBuildFile; productRef = A316F8C22F1503550026D246 /* FirebaseAnalytics */; };
+		A316F8C52F1503550026D246 /* FirebaseCrashlytics in Frameworks */ = {isa = PBXBuildFile; productRef = A316F8C42F1503550026D246 /* FirebaseCrashlytics */; };
+		A316F8C72F1503760026D246 /* HabitAPI in Frameworks */ = {isa = PBXBuildFile; productRef = A316F8C62F1503760026D246 /* HabitAPI */; };
+		A316F8C92F1503760026D246 /* HabitImpl in Frameworks */ = {isa = PBXBuildFile; productRef = A316F8C82F1503760026D246 /* HabitImpl */; };
+		A316F8CB2F1503760026D246 /* FirebaseAnalytics in Frameworks */ = {isa = PBXBuildFile; productRef = A316F8CA2F1503760026D246 /* FirebaseAnalytics */; };
+		A316F8CD2F1503760026D246 /* FirebaseCrashlytics in Frameworks */ = {isa = PBXBuildFile; productRef = A316F8CC2F1503760026D246 /* FirebaseCrashlytics */; };
+		A316F8CF2F1503760026D246 /* FirebaseRemoteConfig in Frameworks */ = {isa = PBXBuildFile; productRef = A316F8CE2F1503760026D246 /* FirebaseRemoteConfig */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		A365772D2F0EC26500AC911A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A365770E2F0EC26300AC911A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A36577152F0EC26300AC911A;
+			remoteInfo = HabitTrackerApp;
+		};
+		A36577372F0EC26500AC911A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A365770E2F0EC26300AC911A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A36577152F0EC26300AC911A;
+			remoteInfo = HabitTrackerApp;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		A316F8B32F1498B30026D246 /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		A36577162F0EC26300AC911A /* HabitTrackerApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = HabitTrackerApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A365772C2F0EC26500AC911A /* HabitTrackerAppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = HabitTrackerAppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A36577362F0EC26500AC911A /* HabitTrackerAppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = HabitTrackerAppUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A3D1876D2F113DE1002AE591 /* HabitCore */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = HabitCore; path = ../HabitCore; sourceTree = SOURCE_ROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		A30F8A732F11751900C6F1DD /* Exceptions for "HabitTrackerApp" folder in "HabitTrackerApp" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = A36577152F0EC26300AC911A /* HabitTrackerApp */;
+		};
+		A30F8A742F11751900C6F1DD /* Exceptions for "HabitTrackerApp" folder in "HabitTrackerAppTests" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				AppDelegate.swift,
+				Assets.xcassets,
+				Info.plist,
+				SceneDelegate.swift,
+			);
+			target = A365772B2F0EC26500AC911A /* HabitTrackerAppTests */;
+		};
+		A30F8A752F11751900C6F1DD /* Exceptions for "HabitTrackerApp" folder in "HabitTrackerAppUITests" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				AppDelegate.swift,
+				Assets.xcassets,
+				Info.plist,
+				SceneDelegate.swift,
+			);
+			target = A36577352F0EC26500AC911A /* HabitTrackerAppUITests */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		A30F8A6C2F11751900C6F1DD /* HabitTrackerApp */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				A30F8A732F11751900C6F1DD /* Exceptions for "HabitTrackerApp" folder in "HabitTrackerApp" target */,
+				A30F8A742F11751900C6F1DD /* Exceptions for "HabitTrackerApp" folder in "HabitTrackerAppTests" target */,
+				A30F8A752F11751900C6F1DD /* Exceptions for "HabitTrackerApp" folder in "HabitTrackerAppUITests" target */,
+			);
+			path = HabitTrackerApp;
+			sourceTree = "<group>";
+		};
+		A365772F2F0EC26500AC911A /* HabitTrackerAppTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = HabitTrackerAppTests;
+			sourceTree = "<group>";
+		};
+		A36577392F0EC26500AC911A /* HabitTrackerAppUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = HabitTrackerAppUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A36577132F0EC26300AC911A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A30F8A432F114B9600C6F1DD /* FirebaseRemoteConfig in Frameworks */,
+				A30F8A3F2F114B9600C6F1DD /* FirebaseAnalytics in Frameworks */,
+				A30F8A462F116F5700C6F1DD /* HabitAPI in Frameworks */,
+				A30F8A412F114B9600C6F1DD /* FirebaseCrashlytics in Frameworks */,
+				A30F8A482F116F5700C6F1DD /* HabitImpl in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A36577292F0EC26500AC911A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A316F8C12F15034A0026D246 /* HabitImpl in Frameworks */,
+				A316F8BF2F15034A0026D246 /* HabitAPI in Frameworks */,
+				A316F8C52F1503550026D246 /* FirebaseCrashlytics in Frameworks */,
+				A316F8C32F1503550026D246 /* FirebaseAnalytics in Frameworks */,
+				A316F8BD2F1503460026D246 /* FirebaseRemoteConfig in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A36577332F0EC26500AC911A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A316F8C72F1503760026D246 /* HabitAPI in Frameworks */,
+				A316F8CD2F1503760026D246 /* FirebaseCrashlytics in Frameworks */,
+				A316F8C92F1503760026D246 /* HabitImpl in Frameworks */,
+				A316F8CB2F1503760026D246 /* FirebaseAnalytics in Frameworks */,
+				A316F8CF2F1503760026D246 /* FirebaseRemoteConfig in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A365770D2F0EC26300AC911A = {
+			isa = PBXGroup;
+			children = (
+				A3D1876D2F113DE1002AE591 /* HabitCore */,
+				A30F8A6C2F11751900C6F1DD /* HabitTrackerApp */,
+				A365772F2F0EC26500AC911A /* HabitTrackerAppTests */,
+				A36577392F0EC26500AC911A /* HabitTrackerAppUITests */,
+				A36577582F1010E400AC911A /* Frameworks */,
+				A36577172F0EC26300AC911A /* Products */,
+				A316F8B32F1498B30026D246 /* GoogleService-Info.plist */,
+			);
+			sourceTree = "<group>";
+		};
+		A36577172F0EC26300AC911A /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A36577162F0EC26300AC911A /* HabitTrackerApp.app */,
+				A365772C2F0EC26500AC911A /* HabitTrackerAppTests.xctest */,
+				A36577362F0EC26500AC911A /* HabitTrackerAppUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A36577582F1010E400AC911A /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A36577152F0EC26300AC911A /* HabitTrackerApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A365773F2F0EC26500AC911A /* Build configuration list for PBXNativeTarget "HabitTrackerApp" */;
+			buildPhases = (
+				A36577122F0EC26300AC911A /* Sources */,
+				A36577132F0EC26300AC911A /* Frameworks */,
+				A36577142F0EC26300AC911A /* Resources */,
+				A316F8B72F1499470026D246 /* ShellScript */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				A30F8A6C2F11751900C6F1DD /* HabitTrackerApp */,
+			);
+			name = HabitTrackerApp;
+			packageProductDependencies = (
+				A30F8A3E2F114B9600C6F1DD /* FirebaseAnalytics */,
+				A30F8A402F114B9600C6F1DD /* FirebaseCrashlytics */,
+				A30F8A422F114B9600C6F1DD /* FirebaseRemoteConfig */,
+				A30F8A452F116F5700C6F1DD /* HabitAPI */,
+				A30F8A472F116F5700C6F1DD /* HabitImpl */,
+			);
+			productName = HabitTrackerApp;
+			productReference = A36577162F0EC26300AC911A /* HabitTrackerApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A365772B2F0EC26500AC911A /* HabitTrackerAppTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A36577442F0EC26500AC911A /* Build configuration list for PBXNativeTarget "HabitTrackerAppTests" */;
+			buildPhases = (
+				A36577282F0EC26500AC911A /* Sources */,
+				A36577292F0EC26500AC911A /* Frameworks */,
+				A365772A2F0EC26500AC911A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A365772E2F0EC26500AC911A /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				A30F8A6C2F11751900C6F1DD /* HabitTrackerApp */,
+				A365772F2F0EC26500AC911A /* HabitTrackerAppTests */,
+			);
+			name = HabitTrackerAppTests;
+			packageProductDependencies = (
+				A316F8BC2F1503460026D246 /* FirebaseRemoteConfig */,
+				A316F8BE2F15034A0026D246 /* HabitAPI */,
+				A316F8C02F15034A0026D246 /* HabitImpl */,
+				A316F8C22F1503550026D246 /* FirebaseAnalytics */,
+				A316F8C42F1503550026D246 /* FirebaseCrashlytics */,
+			);
+			productName = HabitTrackerAppTests;
+			productReference = A365772C2F0EC26500AC911A /* HabitTrackerAppTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		A36577352F0EC26500AC911A /* HabitTrackerAppUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A36577472F0EC26500AC911A /* Build configuration list for PBXNativeTarget "HabitTrackerAppUITests" */;
+			buildPhases = (
+				A36577322F0EC26500AC911A /* Sources */,
+				A36577332F0EC26500AC911A /* Frameworks */,
+				A36577342F0EC26500AC911A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A36577382F0EC26500AC911A /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				A30F8A6C2F11751900C6F1DD /* HabitTrackerApp */,
+				A36577392F0EC26500AC911A /* HabitTrackerAppUITests */,
+			);
+			name = HabitTrackerAppUITests;
+			packageProductDependencies = (
+				A316F8C62F1503760026D246 /* HabitAPI */,
+				A316F8C82F1503760026D246 /* HabitImpl */,
+				A316F8CA2F1503760026D246 /* FirebaseAnalytics */,
+				A316F8CC2F1503760026D246 /* FirebaseCrashlytics */,
+				A316F8CE2F1503760026D246 /* FirebaseRemoteConfig */,
+			);
+			productName = HabitTrackerAppUITests;
+			productReference = A36577362F0EC26500AC911A /* HabitTrackerAppUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A365770E2F0EC26300AC911A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1620;
+				LastUpgradeCheck = 1620;
+				TargetAttributes = {
+					A36577152F0EC26300AC911A = {
+						CreatedOnToolsVersion = 16.2;
+					};
+					A365772B2F0EC26500AC911A = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = A36577152F0EC26300AC911A;
+					};
+					A36577352F0EC26500AC911A = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = A36577152F0EC26300AC911A;
+					};
+				};
+			};
+			buildConfigurationList = A36577112F0EC26300AC911A /* Build configuration list for PBXProject "HabitTrackerApp" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A365770D2F0EC26300AC911A;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				A30F8A3D2F114B9600C6F1DD /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+				A30F8A442F116F5700C6F1DD /* XCLocalSwiftPackageReference "../HabitCore" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = A36577172F0EC26300AC911A /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A36577152F0EC26300AC911A /* HabitTrackerApp */,
+				A365772B2F0EC26500AC911A /* HabitTrackerAppTests */,
+				A36577352F0EC26500AC911A /* HabitTrackerAppUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A36577142F0EC26300AC911A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A316F8B52F1498B30026D246 /* GoogleService-Info.plist in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A365772A2F0EC26500AC911A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A316F8B62F1498B30026D246 /* GoogleService-Info.plist in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A36577342F0EC26500AC911A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A316F8B42F1498B30026D246 /* GoogleService-Info.plist in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		A316F8B72F1499470026D246 /* ShellScript */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${DWARF_DSYM_FOLDER_PATH}/${DWARF_DSYM_FILE_NAME}",
+				"${DWARF_DSYM_FOLDER_PATH}/${DWARF_DSYM_FILE_NAME}/Contents/Resources/DWARF/${PRODUCT_NAME}",
+				"${DWARF_DSYM_FOLDER_PATH}/${DWARF_DSYM_FILE_NAME}/Contents/Info.plist",
+				"$(TARGET_BUILD_DIR)/$(UNLOCALIZED_RESOURCES_FOLDER_PATH)/GoogleService-Info.plist",
+				"$(TARGET_BUILD_DIR)/$(EXECUTABLE_PATH)",
+				"${DWARF_DSYM_FOLDER_PATH}/${DWARF_DSYM_FILE_NAME}/Contents/Resources/DWARF/${PRODUCT_NAME}.debug.dylib",
+			);
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "# Type a script or drag a script file from your workspace to insert its path.\n\"${BUILD_DIR%/Build/*}/SourcePackages/checkouts/firebase-ios-sdk/Crashlytics/run\"\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A36577122F0EC26300AC911A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A36577282F0EC26500AC911A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A36577322F0EC26500AC911A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A365772E2F0EC26500AC911A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A36577152F0EC26300AC911A /* HabitTrackerApp */;
+			targetProxy = A365772D2F0EC26500AC911A /* PBXContainerItemProxy */;
+		};
+		A36577382F0EC26500AC911A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A36577152F0EC26300AC911A /* HabitTrackerApp */;
+			targetProxy = A36577372F0EC26500AC911A /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		A36577402F0EC26500AC911A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = HabitTrackerApp/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.HabitTrackerApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A36577412F0EC26500AC911A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = HabitTrackerApp/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.HabitTrackerApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		A36577422F0EC26500AC911A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		A36577432F0EC26500AC911A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		A36577452F0EC26500AC911A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "-.HabitTrackerAppTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/HabitTrackerApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/HabitTrackerApp";
+			};
+			name = Debug;
+		};
+		A36577462F0EC26500AC911A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "-.HabitTrackerAppTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/HabitTrackerApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/HabitTrackerApp";
+			};
+			name = Release;
+		};
+		A36577482F0EC26500AC911A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "-.HabitTrackerAppUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = HabitTrackerApp;
+			};
+			name = Debug;
+		};
+		A36577492F0EC26500AC911A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "-.HabitTrackerAppUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = HabitTrackerApp;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A36577112F0EC26300AC911A /* Build configuration list for PBXProject "HabitTrackerApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A36577422F0EC26500AC911A /* Debug */,
+				A36577432F0EC26500AC911A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A365773F2F0EC26500AC911A /* Build configuration list for PBXNativeTarget "HabitTrackerApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A36577402F0EC26500AC911A /* Debug */,
+				A36577412F0EC26500AC911A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A36577442F0EC26500AC911A /* Build configuration list for PBXNativeTarget "HabitTrackerAppTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A36577452F0EC26500AC911A /* Debug */,
+				A36577462F0EC26500AC911A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A36577472F0EC26500AC911A /* Build configuration list for PBXNativeTarget "HabitTrackerAppUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A36577482F0EC26500AC911A /* Debug */,
+				A36577492F0EC26500AC911A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		A30F8A442F116F5700C6F1DD /* XCLocalSwiftPackageReference "../HabitCore" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../HabitCore;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		A30F8A3D2F114B9600C6F1DD /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.7.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		A30F8A3E2F114B9600C6F1DD /* FirebaseAnalytics */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A30F8A3D2F114B9600C6F1DD /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalytics;
+		};
+		A30F8A402F114B9600C6F1DD /* FirebaseCrashlytics */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A30F8A3D2F114B9600C6F1DD /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCrashlytics;
+		};
+		A30F8A422F114B9600C6F1DD /* FirebaseRemoteConfig */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A30F8A3D2F114B9600C6F1DD /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseRemoteConfig;
+		};
+		A30F8A452F116F5700C6F1DD /* HabitAPI */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = HabitAPI;
+		};
+		A30F8A472F116F5700C6F1DD /* HabitImpl */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = HabitImpl;
+		};
+		A316F8BC2F1503460026D246 /* FirebaseRemoteConfig */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A30F8A3D2F114B9600C6F1DD /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseRemoteConfig;
+		};
+		A316F8BE2F15034A0026D246 /* HabitAPI */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = HabitAPI;
+		};
+		A316F8C02F15034A0026D246 /* HabitImpl */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = HabitImpl;
+		};
+		A316F8C22F1503550026D246 /* FirebaseAnalytics */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A30F8A3D2F114B9600C6F1DD /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalytics;
+		};
+		A316F8C42F1503550026D246 /* FirebaseCrashlytics */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A30F8A3D2F114B9600C6F1DD /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCrashlytics;
+		};
+		A316F8C62F1503760026D246 /* HabitAPI */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = HabitAPI;
+		};
+		A316F8C82F1503760026D246 /* HabitImpl */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = HabitImpl;
+		};
+		A316F8CA2F1503760026D246 /* FirebaseAnalytics */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A30F8A3D2F114B9600C6F1DD /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalytics;
+		};
+		A316F8CC2F1503760026D246 /* FirebaseCrashlytics */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A30F8A3D2F114B9600C6F1DD /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCrashlytics;
+		};
+		A316F8CE2F1503760026D246 /* FirebaseRemoteConfig */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A30F8A3D2F114B9600C6F1DD /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseRemoteConfig;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = A365770E2F0EC26300AC911A /* Project object */;
+}
